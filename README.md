@@ -1,20 +1,58 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+一款在浏览器里玩的**互动蛋糕制作小游戏**：从烤胚、搅拌奶油与水果、裱花涂抹，到自由装饰，最后完成专属蛋糕。界面与流程由 **Gemini / AI Studio** 相关工具链辅助生成与迭代，适合当作生日主题或轻松解压的小作品。
 
-# Run and deploy your AI Studio app
+## 功能概览
 
-This contains everything you need to run your app locally.
+- **开始界面**：进入游戏流程。
+- **烘烤**：点击操作，等待进度完成。
+- **搅拌**：将牛奶、自选水果（草莓 / 蓝莓 / 抹茶 / 柠檬等）拖入碗中，用打蛋器在碗内搅动达到要求。
+- **裱花**：使用裱花袋在蛋糕上拖动涂抹奶油（Canvas 绘制）。
+- **装饰**：从多种 emoji 装饰中拖拽到蛋糕上，自由摆放。
+- **完成**：展示成品与祝贺文案。
 
-View your app in AI Studio: https://ai.studio/apps/drive/1YZeDNzxHYSoDq7pMm4rlVB2pcg4yWTry
+技术栈：**React 19**、**TypeScript**、**Vite 6**，图标使用 **lucide-react**。开发服务器默认监听 **3000** 端口，并绑定 `0.0.0.0` 便于局域网访问。
 
-## Run Locally
+## 环境要求
 
-**Prerequisites:**  Node.js
+- [Node.js](https://nodejs.org/)（建议当前 LTS 版本）
+- 包管理器：**npm**（或自行改用 pnpm / yarn，需对应调整命令）
 
+## 本地运行方式
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+在项目根目录执行：
+
+```bash
+npm install
+npm run dev
+```
+
+浏览器打开终端里提示的本地地址（一般为 `http://localhost:3000`）。
+
+### 可选：环境变量
+
+模板中在 `vite.config.ts` 里预留了 `GEMINI_API_KEY` 的注入（用于与 Gemini API 相关的扩展）。若你仅为游玩本小游戏，**可以不配置**；若后续接入需要 API Key 的功能，可在项目根目录创建 `.env.local`：
+
+```env
+GEMINI_API_KEY=你的密钥
+```
+
+## 构建与预览生产包
+
+```bash
+npm run build
+npm run preview
+```
+
+## 参考视频 / 笔记
+
+与这个生日向小项目相关的分享（需在小红书 App 或网页中打开）：
+
+- [小红书笔记（短链）](http://xhslink.com/o/9pfbHWwM8u3)  
+  复制链接后打开**小红书**即可查看对应笔记。
+
+## 许可与说明
+
+本项目为个人/学习向网页小游戏，素材与 emoji 展示请以实际仓库内资源为准。欢迎自行二改与部署。
+
+---
+
+*Gemini3 制作的网页蛋糕小游戏——最近也在推生日主题，玩得开心～*
